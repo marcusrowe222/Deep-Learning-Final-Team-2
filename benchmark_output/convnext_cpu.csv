@@ -1,0 +1,2 @@
+model,parameters,batch,sequence_length,cpu_ms_per_forward,output_shape
+ConvNeXtCNN,5169936,1,2048,24.7269,(1, 512)
