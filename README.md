@@ -75,3 +75,25 @@ windows. These files are overwritten when the same cell line and fold are run
 again, so back them up if needed. A smoke test using `max_batches` logs only
 the batches it processes.
 
+## Experimental Results Analysis
+
+The `analyze_results.py` script aggregates the recorded ConvNeXtCNN experimental results across four human cell lines and five cross-validation folds per cell line.
+
+To generate the analysis tables and figures, run the following command from the project root:
+
+```bash
+python analyze_results.py
+```
+
+The generated files are saved in the `analysis_output/` directory and include:
+
+- `all_fold_results.csv`: Individual results for all 20 experimental runs.
+- `cell_line_summary.csv`: Aggregated performance and recorded training times for each cell line.
+- Training and validation loss curves.
+- Five-fold test Pearson correlation comparisons.
+- Validation Pearson correlation across training epochs.
+- Training time comparisons across cell lines.
+
+The analysis uses existing experimental metrics and does not require retraining the models, downloading genomic datasets, or accessing a GPU.
+
+Across the 20 experimental runs, ConvNeXtCNN achieved an overall mean test Pearson correlation of 0.6862, with the highest individual fold correlation of 0.7156.
