@@ -1,0 +1,81 @@
+{
+  "model": "TinyCNN",
+  "parameters": 2801,
+  "cell_line": "GM12878",
+  "fold": 0,
+  "best_val_loss": 0.44346555563960394,
+  "test_loss": 0.4191933735686155,
+  "test_pearson": 0.2990757006371446,
+  "history": [
+    {
+      "epoch": 0,
+      "val_loss": 0.4535391204432005,
+      "val_pearson": 0.28688850187817216,
+      "epoch_seconds": 104.60796117782593,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 1,
+      "val_loss": 0.4475758370243043,
+      "val_pearson": 0.2963633229316051,
+      "epoch_seconds": 90.75966215133667,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 2,
+      "val_loss": 0.44568298097147596,
+      "val_pearson": 0.30276734166377706,
+      "epoch_seconds": 91.8030002117157,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 3,
+      "val_loss": 0.44767973218365287,
+      "val_pearson": 0.3031803827683117,
+      "epoch_seconds": 92.66039204597473,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 4,
+      "val_loss": 0.44536029328649285,
+      "val_pearson": 0.3062763597918419,
+      "epoch_seconds": 90.40081429481506,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 5,
+      "val_loss": 0.4440278078461354,
+      "val_pearson": 0.3061756972604007,
+      "epoch_seconds": 140.71588611602783,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 6,
+      "val_loss": 0.4466039378208899,
+      "val_pearson": 0.3064011345932064,
+      "epoch_seconds": 91.00578713417053,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 7,
+      "val_loss": 0.4436490850480315,
+      "val_pearson": 0.3068926167474095,
+      "epoch_seconds": 90.14871883392334,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 8,
+      "val_loss": 0.4435507687811848,
+      "val_pearson": 0.30738039767762604,
+      "epoch_seconds": 90.08233094215393,
+      "train_steps": 12243
+    },
+    {
+      "epoch": 9,
+      "val_loss": 0.44346555563960394,
+      "val_pearson": 0.3073095364488501,
+      "epoch_seconds": 89.76717805862427,
+      "train_steps": 12243
+    }
+  ]
+}
